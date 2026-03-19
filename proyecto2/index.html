@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio Backend</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            max-width: 800px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .tech-stack {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .tech-item {
+            display: inline-block;
+            background: rgba(255,255,255,0.3);
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        .back-btn {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .back-btn:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Consultorio Backend</h1>
+        <p>Sistema backend para la gestión de consultorios médicos y citas de pacientes.</p>
+        
+        <div class="tech-stack">
+            <h3>Tecnologías Utilizadas:</h3>
+            <div class="tech-item">Java</div>
+            <div class="tech-item">Spring Boot</div>
+            <div class="tech-item">Spring Security</div>
+            <div class="tech-item">PostgreSQL</div>
+            <div class="tech-item">JPA/Hibernate</div>
+            <div class="tech-item">JWT</div>
+            <div class="tech-item">RESTful API</div>
+        </div>
+        
+        <p><strong>Características principales:</strong></p>
+        <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+            <li>Gestión de pacientes y médicos</li>
+            <li>Sistema de agendamiento de citas</li>
+            <li>Historial clínico de pacientes</li>
+            <li>Autenticación y autorización JWT</li>
+            <li>API RESTful para consumo frontend</li>
+            <li>Gestión de especialidades médicas</li>
+        </ul>
+        
+        <a href="../index.html" class="back-btn">← Volver al Portafolio</a>
+    </div>
+</body>
+</html>
